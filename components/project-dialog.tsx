@@ -55,7 +55,7 @@ export function ProjectDialog({
 
           <div className="mt-10 flex flex-wrap gap-4">
           <a href={project.demo} target="_blank" rel="noopener noreferrer" className="btn-brass">Abrir demo <ArrowUpRightIcon /></a>
-          <a
+          {project.github && <a
             href={project.github}
             target="_blank"
             rel="noopener noreferrer"
@@ -64,7 +64,7 @@ export function ProjectDialog({
             <GithubIcon />
             Ver no GitHub
             <ArrowUpRightIcon />
-          </a>
+          </a>}
           </div>
         </Dialog.Popup>
       </Dialog.Portal>

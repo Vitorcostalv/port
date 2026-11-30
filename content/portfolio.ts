@@ -107,7 +107,7 @@ export type Project = {
   summary: string;
   description: string;
   stack: string[];
-  github: string;
+  github?: string;
   demo: string;
   preview: string;
   previewAlt: string;
@@ -115,14 +115,14 @@ export type Project = {
 
 export const projects: Project[] = [
   {
-    title: "SONDA",
-    summary: "Investigue a segurança e a qualidade de websites com evidências reais.",
-    description: "Observatório digital que analisa HTTPS, headers, cookies e HTML de páginas públicas. A versão online funciona sem Docker, com relatórios privados, histórico, projetos, comparação e exportação JSON/PDF. Mostra a cobertura da análise e as verificações inconclusivas. O modo completo opcional usa um navegador isolado para screenshots e acessibilidade automatizada.",
-    stack: ["Next.js", "TypeScript", "React", "Vercel Blob", "Playwright", "Vitest"],
-    github: "https://github.com/Vitorcostalv/sonda",
-    demo: "https://sonda-snowy.vercel.app/",
-    preview: "/projects/sonda.png",
-    previewAlt: "SONDA com radar orbital, formulário de diagnóstico de websites e módulos de segurança, privacidade, acessibilidade, performance e SEO.",
+    title: "Real-Time",
+    summary: "Edite documentos em equipe, com cursores ao vivo e sincronização offline.",
+    description: "Editor colaborativo com React e TipTap no frontend e Java 21 com Spring Boot no backend. O Yjs concilia edições simultâneas, o PostgreSQL mantém o histórico e o Redis distribui eventos entre instâncias. Inclui comentários ancorados, permissões por workspace e restauração de versões sem apagar o histórico.",
+    stack: ["Java 21", "Spring Boot", "React", "TypeScript", "Yjs", "PostgreSQL", "Redis", "WebSocket"],
+    github: "https://github.com/Vitorcostalv/Real-Time",
+    demo: "https://real-time-collab-vc.vercel.app/",
+    preview: "/projects/real-time.webp",
+    previewAlt: "Editor do Real-Time com cursor remoto, comentário ancorado e confirmação de salvamento.",
   },
   {
     title: "CLT vs PJ",
@@ -135,24 +135,23 @@ export const projects: Project[] = [
     previewAlt: "Calculadora CLT vs PJ com comparação de propostas, holerite e guia do Simples Nacional.",
   },
   {
-    title: "Fósforo",
-    summary: "Redes neurais aprendendo a jogar Flappy Bird.",
-    description: "Simulação com NEAT, visualização das redes e gráficos de evolução. Permite ajustar o treino, editar fases e jogar contra a IA.",
-    stack: ["Next.js", "TypeScript", "Canvas", "Web Workers", "NEAT"],
-    github: "https://github.com/Vitorcostalv/fosforo",
-    demo: "https://fosforo-lab.vercel.app/",
-    preview: "/projects/fosforo.png",
-    previewAlt: "Laboratório Fósforo com simulação de pássaros, rede neural, gráficos e parâmetros de evolução.",
+    title: "Sara Core",
+    summary: "Explore ecossistemas 3D gerados a partir de descrições em português.",
+    description: "Simulador ecológico desenvolvido como TCC. A IA interpreta a descrição; regras determinísticas validam clima, recursos, fauna e rede trófica. O visualizador permite explorar o ambiente e observar cenários de bioinvasão. A proposta é educacional, sem previsão ecológica.",
+    stack: ["React", "TypeScript", "Three.js", "Node.js", "PostgreSQL"],
+    github: "https://github.com/Vitorcostalv/Sara_core",
+    demo: "https://sara-core-one.vercel.app/ecology",
+    preview: "/projects/sara-core.webp",
+    previewAlt: "Observatório ecológico do Sara Core com configuração do bioma e visualizador 3D.",
   },
   {
-    title: "Tarja",
-    summary: "Identifique dados pessoais e sensíveis em schemas SQL.",
-    description: "Analisa schemas MySQL, sinaliza possíveis dados pessoais e sensíveis e gera um rascunho de inventário. Mostra o motivo de cada classificação para revisão.",
-    stack: ["Next.js", "TypeScript", "MySQL / DDL", "Vitest"],
-    github: "https://github.com/Vitorcostalv/tarja",
-    demo: "https://tarja-lgpd.vercel.app/",
-    preview: "/projects/tarja.png",
-    previewAlt: "Tarja analisando colunas de um schema SQL com categorias, confiança e explicação de um dado sensível.",
+    title: "Lógica Lab",
+    summary: "Aprenda programação com exercícios em que dá pra ver o código em ação.",
+    description: "Plataforma de ensino com trilhas progressivas, dicas e seis áreas de prática. No estúdio de automação, por exemplo, o código move um robô em um armazém isométrico. Inclui execução isolada, duelos e atividades que funcionam offline no app instalável.",
+    stack: ["JavaScript", "TypeScript", "Supabase", "WebAssembly", "PWA"],
+    demo: "https://logica-lab-vc.vercel.app/",
+    preview: "/projects/logica-lab.webp",
+    previewAlt: "Estúdio do Lógica Lab com editor de JavaScript e robô entregando uma caixa em um armazém isométrico.",
   },
 ];
 

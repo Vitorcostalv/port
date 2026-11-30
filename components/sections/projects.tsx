@@ -19,7 +19,7 @@ export function Projects() {
         </div>
         <ul>
           {projects.map((project, index) => (
-            <li key={project.github}>
+            <li key={project.title}>
               <InView amount={0.12} className="seq grid gap-8 border-b border-[var(--rule)] py-10 sm:gap-10 sm:py-16 lg:grid-cols-12 lg:items-center lg:gap-x-12">
                 <div className="min-w-0 lg:col-span-5">
                   <p className="font-mono text-[0.625rem] uppercase tracking-[0.2em] text-brass">{String(index + 1).padStart(2, "0")} / Projeto pessoal</p>
@@ -30,7 +30,7 @@ export function Projects() {
                   </ul>
                   <div className="mt-8 flex flex-wrap items-center gap-x-6 gap-y-3">
                     <a href={project.demo} target="_blank" rel="noopener noreferrer" aria-label={`Abrir demo de ${project.title} em nova aba`} className="btn-brass">Abrir demo <ArrowUpRightIcon /></a>
-                    <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`Ver código de ${project.title} no GitHub`} className="link-draw inline-flex min-h-11 items-center gap-2 font-mono text-[0.6875rem] uppercase tracking-[0.16em] text-parchment"><GithubIcon /> GitHub</a>
+                    {project.github && <a href={project.github} target="_blank" rel="noopener noreferrer" aria-label={`Ver código de ${project.title} no GitHub`} className="link-draw inline-flex min-h-11 items-center gap-2 font-mono text-[0.6875rem] uppercase tracking-[0.16em] text-parchment"><GithubIcon /> GitHub</a>}
                     <ProjectDialog project={project} />
                   </div>
                 </div>
